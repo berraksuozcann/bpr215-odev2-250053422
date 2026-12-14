@@ -17,3 +17,11 @@
 
 Projedeki Java kaynak dosyaları `src` klasöründe bulunmaktadır.
 Programı IntelliJ IDEA üzerinden Main.java dosyasını çalıştırarak başlatabilirsiniz.
+
+## Proje İçeriği
+
+- Runner: Koşucu bilgilerini ve bitirme sürelerini tutar.
+- RunnerGenerator: Tekrarlanabilir test verileri üretir.
+- SearchTools: Özyinelemeli ve doğrusal arama işlemlerini gerçekleştirir.
+- Sorter: Selection Sort, Insertion Sort ve Merge Sort algoritmalarını içerir.
+- Main: Arama, sıralama ve performans deneylerini çalıştırır.
