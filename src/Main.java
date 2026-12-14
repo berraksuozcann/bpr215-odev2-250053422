@@ -192,10 +192,10 @@ public class Main {
                 new Runner(1001, "Ali", "Alanya", 12000),
                 new Runner(1002, "Banu", "Konya", 11000),
                 new Runner(1003, "Cem", "Alanya", 12000),
-                new Runner(1004, "Duru", "Izmir", 10500),
+                new Runner(1004, "Duru", "İzmir", 10500),
                 new Runner(1005, "Eda", "Antalya", 11000),
                 new Runner(1006, "Fatih", "Ankara", 12000),
-                new Runner(1007, "Gul", "Manavgat", 10500),
+                new Runner(1007, "Gül", "Manavgat", 10500),
                 new Runner(1008, "Hakan", "Alanya", 11000)
         };
 
